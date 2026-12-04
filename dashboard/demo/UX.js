@@ -12,7 +12,7 @@ class UX {
     init = {
         name: "UX.js",
         version: "1.154",
-        copyright: "(c) 2024 flaneurette",
+        copyright: "(c) 2024 activelore",
         license: "GNU",
         instanceid: 1e5
     }
